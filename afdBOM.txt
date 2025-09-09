@@ -1,0 +1,12 @@
+    C1	0.1 uFd	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder	~												10	10	1
+>  D1-D8	Z0103MN	Package_TO_SOT_SMD:SOT-223	http://www.st.com/resource/en/datasheet/z01.pdf		https://www.st.com/content/ccc/resource/technical/document/datasheet/af/ee/c1/7b/df/8a/46/d7/CD00002268.pdf/files/CD00002268.pdf/jcr:content/translations/en.CD00002268.pdf	https://www.digikey.com/en/products/detail/stmicroelectronics/Z0103NN5AA4/2827071	Triac	497-12382-1-ND					$0.6		10	80	8
+>  J1, J2	Qwiic_Connector	Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical													10	20	2
+>  J3, J4	HighVoltageAC	Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical	~												0	0	2
+    JP1	ADDR0	Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm	~												0	0	1
+    JP2	ADDR1	Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm	~												0	0	1
+    JP3	ADDR2	Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm	~												0	0	1
+>  R1-R3	10K Ohm	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	~												10	30	3
+>  R4-R27	390	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder	~												10	240	24
+    U1	PCF8574TS	Package_SO:SSOP-20_4.4x6.5mm_P0.65mm	http://www.nxp.com/documents/data_sheet/PCF8574_PCF8574A.pdf		https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf	https://www.digikey.com/en/products/detail/nxp-usa-inc/PCF8574TS-3-118/735692	I2C I/O Expander	568-1078-1-ND					$1.86		10	10	1
+>  U2-U9	QTM3063T1	jdn_library:4-SMD_3.8x4.6mm	http://optoelectronics.liteon.com/upload/download/DS70-2001-026/MOC306X%20series%20201606.pdf	Isolators	https://www.qt-brightek.com/datasheet/QTM303X_304X_306X_308X_Zero-Crossing_triac_series.pdf	https://www.digikey.com/en/products/detail/qt-brightek-qtb/QTM3063T1/8445549	OPTOISOLATOR 5KV TRIAC 4pin mini-flat	1516-1306-1-ND	Optoisolators - Triac, SCR Output	QTM3063T1	QT Brightek	Active	$.706		10	80	8
+    DS1	IEL-O-VI_C63.396.208-02_SMD	jdn_library:C63.396.208-02_SMD													0	0	1
